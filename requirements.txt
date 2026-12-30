@@ -1,0 +1,36 @@
+
+# ==========================================
+# KK-ATLAS ENTERPRISE AI
+# Python 3.12
+# ==========================================
+
+# Backend API
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+
+# Configuration and validation
+pydantic-settings==2.8.1
+python-dotenv==1.0.1
+jinja2==3.1.6
+
+# Database
+psycopg[binary,pool]>=3.3.6,<4.0
+
+# AWS integration
+boto3==1.37.38
+
+# Document processing
+pypdf==5.4.0
+python-docx==1.1.2
+
+# HTTP client
+httpx==0.28.1
+
+# Agent orchestration
+langgraph==1.3.6
+
+# Vector database
+pinecone==11.1.0
+
+# Agent observability
+glassflow-rius==1.6.0
