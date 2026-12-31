@@ -34,3 +34,6 @@ pinecone==11.1.0
 
 # Agent observability
 glassflow-rius==1.6.0
+
+# Local LLM integration
+ollama==0.6.5

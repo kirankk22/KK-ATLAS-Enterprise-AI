@@ -1,0 +1,21 @@
+{
+    "python.defaultInterpreterPath": "/Users/kirankumar/miniforge3/envs/atlas/bin/python",
+    "python.analysis.typeCheckingMode": "basic",
+    "sqltools.connections": [
+        {
+            "pgOptions": {
+                "ssl": {
+                    "rejectUnauthorized": true
+                }
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "dpg-dcr301m8bjmc73aoacjg-a.oregon-postgres.render.com",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "Render PostgreSQL",
+            "database": "kk_atlas_ai",
+            "username": "kk_atlas_user"
+        }
+    ]
+}
